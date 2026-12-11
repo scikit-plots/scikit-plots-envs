@@ -2920,7 +2920,7 @@ dev = [
     { name = "jupyterlite-sphinx" },
     { name = "jupytext" },
     { name = "markdownify" },
-    { name = "meson", specifier = ">=1.5.0" },
+    { name = "meson", specifier = ">=1.10.0" },
     { name = "meson-python", specifier = ">=0.16.0" },
     { name = "mpmath" },
     { name = "mypy" },

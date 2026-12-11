@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "05debfed9c227ebd418198f24fae4cf8dc0cb1cfe1273286a5ee3b6f76551cac"
+            "sha256": "3a55b127e300c19644d19d797710c124b201f38249f992edf2b4aad056ad2240"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -164,8 +164,7 @@
                 "sha256:49fef1ae6440c182052f407c8d34a68f72efc36db9ca90dc0113398f2fdde8bb",
                 "sha256:5a1f80bf1daa489495071efbb095d75a634cf28a8bc299581244063b53176151"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.10'",
             "version": "==8.7.1"
         },
         "importlib-resources": {
@@ -401,8 +400,7 @@
                 "sha256:f15975dfec0cf2239224d80e32c3170b1d168335eaedee69da84fbe9f1f9cd04",
                 "sha256:f26b258c385842546006213344c50655ff1555a9338e2e5e02a0756dc3e803dd"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version >= '3.9' and python_version != '3.13'",
             "version": "==2.0.2"
         },
         "packaging": {
@@ -701,8 +699,7 @@
                 "sha256:806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b",
                 "sha256:b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '2.6' and python_version not in '3.0, 3.1, 3.2'",
+            "markers": "python_version < '3.11'",
             "version": "==0.10.2"
         },
         "tomli": {
@@ -773,8 +770,7 @@
                 "sha256:f79203b3965b4000e91808aaa7c040206093f2b8bf86f455982f2274c9ccf442",
                 "sha256:fd4dc129784e0c5335bd4e61dfcc4487499a013419e655cf2da1d091b7e0efdc"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.8'",
+            "markers": "python_version < '3.11'",
             "version": "==2.5.0"
         },
         "tomli-w": {
@@ -782,8 +778,7 @@
                 "sha256:188306098d013b691fcadc011abd66727d3c414c571bb01b1a174ba8c983cf90",
                 "sha256:2dd14fac5a47c27be9cd4c976af5a12d87fb1f0b4512f81d69cce3b35ae25021"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.11'",
             "version": "==1.2.0"
         },
         "tzdata": {
@@ -799,7 +794,7 @@
                 "sha256:0b3596c50a5c700c9cb40ba8d86d9f2cc4807e9bedb06bcdf7fac85633e444dc",
                 "sha256:32120e378d32cd9714ad503c1d024619063ec28aad2248dc6672ad13edfa5110"
             ],
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.10'",
             "version": "==3.23.1"
         }
     },
@@ -841,8 +836,7 @@
                 "sha256:f0a4fd88d737719071cbfb1eba7520ca6e64c118b71b72525944b8d7bb20327c",
                 "sha256:f7cb8141620ec4cb3be55601115126d9a1b084ef5bdea0bb510007efa42e8cfe"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "sys_platform != 'emscripten'",
             "version": "==1.3.19"
         },
         "alabaster": {
@@ -2010,8 +2004,7 @@
                 "sha256:f3736fe21da2b7d8a13fe8fe415f1272d2a1ccdeff4849c1421d2fb30fd533bc",
                 "sha256:f4e025e852754ca833401777c25888acb96889ee2c27e7e629a19aee288833f0"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.8'",
+            "markers": "python_version < '3.10'",
             "version": "==3.11.0"
         },
         "hypothesis": {
@@ -2060,8 +2053,7 @@
                 "sha256:49fef1ae6440c182052f407c8d34a68f72efc36db9ca90dc0113398f2fdde8bb",
                 "sha256:5a1f80bf1daa489495071efbb095d75a634cf28a8bc299581244063b53176151"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.10'",
             "version": "==8.7.1"
         },
         "importlib-resources": {
@@ -3158,8 +3150,7 @@
                 "sha256:f15975dfec0cf2239224d80e32c3170b1d168335eaedee69da84fbe9f1f9cd04",
                 "sha256:f26b258c385842546006213344c50655ff1555a9338e2e5e02a0756dc3e803dd"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version >= '3.9' and python_version != '3.13'",
             "version": "==2.0.2"
         },
         "numpydoc": {
@@ -4882,8 +4873,7 @@
                 "sha256:806143ae5bfb6a3c6e736a764057db0e6a0e05e338b5630894a5f779cabb4f9b",
                 "sha256:b3bda1d108d5dd99f4a20d24d9c348e91c4db7ab1b749200bded2f839ccbe68f"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '2.6' and python_version not in '3.0, 3.1, 3.2'",
+            "markers": "python_version < '3.11'",
             "version": "==0.10.2"
         },
         "tomli": {
@@ -4954,8 +4944,7 @@
                 "sha256:f79203b3965b4000e91808aaa7c040206093f2b8bf86f455982f2274c9ccf442",
                 "sha256:fd4dc129784e0c5335bd4e61dfcc4487499a013419e655cf2da1d091b7e0efdc"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.8'",
+            "markers": "python_version < '3.11'",
             "version": "==2.5.0"
         },
         "tomli-w": {
@@ -4963,8 +4952,7 @@
                 "sha256:188306098d013b691fcadc011abd66727d3c414c571bb01b1a174ba8c983cf90",
                 "sha256:2dd14fac5a47c27be9cd4c976af5a12d87fb1f0b4512f81d69cce3b35ae25021"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.11'",
             "version": "==1.2.0"
         },
         "tornado": {
@@ -5103,8 +5091,7 @@
                 "sha256:f7c8f781d2502437609b0ca0ebf47fca0c007b35eaa95251e3de6a8b499a6f8b",
                 "sha256:fbb58115e41cf1b4d8b3c932765e85a843d86830eea6fcc9158ded845e2691a7"
             ],
-            "index": "pypi",
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.13'",
             "version": "==2.2.4"
         },
         "wcwidth": {
@@ -5201,7 +5188,7 @@
                 "sha256:0b3596c50a5c700c9cb40ba8d86d9f2cc4807e9bedb06bcdf7fac85633e444dc",
                 "sha256:32120e378d32cd9714ad503c1d024619063ec28aad2248dc6672ad13edfa5110"
             ],
-            "markers": "python_version >= '3.9'",
+            "markers": "python_version < '3.10'",
             "version": "==3.23.1"
         }
     }
