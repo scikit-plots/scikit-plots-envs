@@ -36,6 +36,11 @@ on:
         default: "both"
         type: choice
         options: ["both", "uv", "pipenv"]
+      publish:
+        description: "Open or update the pull request (false = dry run: lock and verify only)"
+        required: false
+        default: true
+        type: boolean
   schedule:
     # Monthly, 1st at 04:17 UTC.
     - cron: "17 4 1 * *"
@@ -227,17 +232,16 @@ jobs:
             done
             RT="${FLAT}/runtime.floors.txt"; DEV="${FLAT}/dev.floors.txt"
           fi
+          # The Pipfile is written, not imported with `pipenv install -r`
+          # (which also installs the ~260-package development set: on a new
+          # Python without wheels, catboost and h5py fail to build). Lock it,
+          # then install the runtime set only, as a check.
+          python .github/scripts/pipfile_from_reqs.py "${RT}" "${DEV}" "${OUT}" "${PY_VERSION}"
           cd "${OUT}"
-          printf '%s\n' '[[source]]' 'url = "https://pypi.org/simple"' 'verify_ssl = true' \
-            'name = "pypi"' '' '[requires]' "python_version = \"${PY_VERSION}\"" > Pipfile
           export PIPENV_PIPFILE="${OUT}/Pipfile"
-          pipenv install -r "${RT}"
-          pipenv install --dev -r "${DEV}"
-          # Older Pipenv (2024.x on 3.8) writes the lock before importing -r.
-          if ! pipenv verify; then
-            pipenv lock
-            pipenv verify
-          fi
+          pipenv lock
+          pipenv verify
+          pipenv sync
           .venv/bin/python -c "import numpy, scipy, pandas, matplotlib, sklearn; print('imports ok')"
           rm -rf .venv
           python - meta.json <<'PY'
@@ -264,7 +268,8 @@ jobs:
     name: "🔀 Pull request"
     needs: [setup, uv, pipenv]
     # Publish whatever succeeded; a failed cell keeps its previous entry.
-    if: ${{ always() && needs.setup.result == 'success' }}
+    # A dry run (publish=false) stops after the cells; a schedule publishes.
+    if: ${{ always() && needs.setup.result == 'success' && inputs.publish != false }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

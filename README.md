@@ -39,6 +39,11 @@ scipy, pandas, matplotlib and scikit-learn before it is published. The
 results arrive as one pull request here; a cell that fails keeps its previous
 lock.
 
+Pipenv cells are locked without installing the development set: the
+Pipfile is written from the requirements (scikit-plots'
+`.github/scripts/pipfile_from_reqs.py`), locked, and only the runtime set
+is installed as a check, the way `uv sync --no-dev` checks a uv cell.
+
 Two rules of the policy apply to old interpreters:
 
 - `env_markers`: the MCP SDK needs Python 3.10, so the 3.8 and 3.9
@@ -47,6 +52,9 @@ Two rules of the policy apply to old interpreters:
   backtracks into releases that no longer build, so each requirement gets a
   lower bound (`>=`) from uv's lock of the same requirements. Never an exact
   pin.
+
+A dry run (`publish: false`) locks and verifies the requested cells without
+opening a pull request.
 
 `.github/workflows/check.yml` fails a pull request whose files differ from
 `MANIFEST.json` (`python scripts/manifest.py check`).
