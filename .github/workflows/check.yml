@@ -1,0 +1,49 @@
+# .github/workflows/check.yml
+#
+# Every pull request and push: the committed locks match MANIFEST.json, and
+# scripts/manifest.py passes its tests on the lowest and a current Python.
+
+name: "Check 🧾 manifest"
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: "Python ${{ matrix.python }}"
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # setup-python has no 3.8 for Ubuntu 26.04 (ubuntu-latest).
+          - python: "3.8"
+            runner: ubuntu-24.04
+          - python: "3.13"
+            runner: ubuntu-latest
+    steps:
+      - name: "⬇️ Checkout"
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: "🐍 Set up Python"
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: "🧾 Check"
+        run: |
+          python -B scripts/manifest.py check
+          python -B -m unittest discover -s tests -v

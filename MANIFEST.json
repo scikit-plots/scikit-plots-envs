@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "source_repository": "scikit-plots/scikit-plots",
+  "environments": {
+    "pipenv": {
+      "3.8": {
+        "path": "pipenv/py38",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.8",
+        "tool_version": "pipenv 2024.4.1",
+        "generated": "2026-12-06",
+        "packages": 275,
+        "files": {
+          "Pipfile": "1a53d4514b45df214219d92eeed2208ac3b55fcb2f7f76f29b307d603378e790",
+          "Pipfile.lock": "7a26cbc00c80be8ba0b3b782200453f288b49a12f62ea85b32329858a48e07bb"
+        }
+      },
+      "3.9": {
+        "path": "pipenv/py39",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.9",
+        "tool_version": "pipenv 2025.0.4",
+        "generated": "2026-12-06",
+        "packages": 276,
+        "files": {
+          "Pipfile": "30f612ef9df6f644de5414b6d69642fdee4ad35ecde3da6c15592c1fab55ac2d",
+          "Pipfile.lock": "d282b4c72d928b3b702be794616376ed88b850a334acfde5cdbae60ba0f6d6df"
+        }
+      }
+    },
+    "uv": {
+      "3.8": {
+        "path": "uv/py38",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.8",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 264,
+        "files": {
+          "pyproject.toml": "d864731170f18f61d194a841781e01422cc48df34710357fa52712c39ccd9b9b",
+          "uv.lock": "bd9f800fb94d54baa7fbbac3197f608e6beb9b17ff976a677d1f2fba5c29474e"
+        }
+      },
+      "3.9": {
+        "path": "uv/py39",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.9",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 262,
+        "files": {
+          "pyproject.toml": "89afd3fbc9a5c7fe56bb5a7376bb4be30d9265d25b0c88e694955cbe15a53cb6",
+          "uv.lock": "05f41bad886b3e20c6b37baa8d0e88215a216835d62a015f5b13d7640967e309"
+        }
+      },
+      "3.10": {
+        "path": "uv/py310",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.10",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 272,
+        "files": {
+          "pyproject.toml": "238a57ff7b719fadac7b8808d749fbb8c77c6e3c1e9df71865d592ecdf09380f",
+          "uv.lock": "8536526a5277ff224a410db8f4fcf4a4dac83f21aac71f6874e710b46117c513"
+        }
+      },
+      "3.11": {
+        "path": "uv/py311",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.11",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 268,
+        "files": {
+          "pyproject.toml": "be4b82af8eba70b52c8b7910b6d4cfde0a5506283ff5fcac3a04fd4a97fab21c",
+          "uv.lock": "9a03b783ef1d5be1c3969e610179b97c47ca026b00119b69573e1a61fdf921c0"
+        }
+      },
+      "3.12": {
+        "path": "uv/py312",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.12",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 266,
+        "files": {
+          "pyproject.toml": "feed41ec675dd0d8d5d16e626dd8e557228f12d761edaa9ea2d1e6285ad5fbf6",
+          "uv.lock": "aecb268271afea14fc36d20c1e5074ee83b883cf2d7591eda4f9c67b0ed855fa"
+        }
+      },
+      "3.13": {
+        "path": "uv/py313",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.13",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 266,
+        "files": {
+          "pyproject.toml": "d7fd6cca8f93c300af98ee2458376af55720cfe7d7a9226c8a109a085699b61c",
+          "uv.lock": "ec7c67e01f899a7c1ff170c3619b72b2ba0039f9b6976e9b3f0a5454c41dce94"
+        }
+      },
+      "3.14": {
+        "path": "uv/py314",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.14",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 266,
+        "files": {
+          "pyproject.toml": "6b35dbda5a13bb2fe6a6405bcbd65040989cddaea1c7ea562606668a532b2525",
+          "uv.lock": "bac1c291bf6419b87e001b60c3ec17cf9b1f1bf0d4e08df161d5c1a060a1cf29"
+        }
+      },
+      "3.15": {
+        "path": "uv/py315",
+        "source_commit": "25b6356969841314a0c85bba622b5960b903346b",
+        "python": "3.15",
+        "tool_version": "uv 0.11.32",
+        "generated": "2026-12-06",
+        "packages": 265,
+        "files": {
+          "pyproject.toml": "692c4d8d1fc28705772376abc3fe43ca4b39aff3740b37b86d6201e3972bdd75",
+          "uv.lock": "d3513e23e4804f6cd7cb4117db01ee1ec4ba1a0de1f52ead385c848bfbc9e265"
+        }
+      }
+    }
+  }
+}
